@@ -1,0 +1,65 @@
+Подготовлено 114 из 114 строк. Вопросы для сверки приведены ниже.
+
+Источники символики:
+Авантюрин Желтый: https://shinystorm.com.au/pages/discover-q-z
+Авантюрин Зеленый: https://frequencies.lv/en/encyclopedia/green-aventurine/
+Авантюрин Персиковый: https://frequencies.lv/en/encyclopedia/peach-aventurine/
+Агат Голубой: https://yunagate.com/blue-agate-meaning/
+Агат Зеленый: https://frequencies.lv/en/encyclopedia/green-agate/
+Агат Серый: https://www.nornenthal.eu/index.php?id=157&language=en&site=edelsteinlexikon.php&sub=details
+Агат Черный: https://frequencies.lv/en/encyclopedia/black-agate/
+Аквамарин: https://thesignsandmeanings.com/crystals/aquamarine/
+Амазонит: https://www.amethystcat.eu/collections/amazonite
+Аметист: https://pandoragroup.com/-/media/files/policies-and-statements/gemstones_high.pdf#page=25
+Апатит: https://www.crystalvaults.com/crystal-encyclopedia/apatite/
+Горный Хрусталь: https://auraliscrystals.com/blogs/crystal-meanings/clear-quartz-meaning
+Гранат: https://www.gemsociety.org/article/garnet-symbolism-legends/
+Изумруд: https://frequencies.lv/en/encyclopedia/emerald/
+Иолит: https://www.grimoire.love/encyclopedia/iolite/
+Кальцит: https://www.mindbodybase.com/crystals/calcite/
+Кварц Дымчатый: https://evashucrystals.com/pages/crystals-smoky-quartz
+Кварц Лимонный: https://carrejewellery.com/pages/lemon-quartz/
+Кварц Розовый: https://crystalsdecoded.com/stones/rose-quartz/
+Кварц с Рутилом: https://www.nornenthal.eu/index.php?id=119&language=en&site=edelsteinlexikon.php&sub=details
+Кварц с Турмалином: https://wiccaacademy.com/witchs-cabinet/crystals/tourmalinated-quartz/
+Лава: https://www.sacredessence.co.uk/collections/lava-rock
+Лазурит: https://www.unearthedcrystals.com.au/pages/lapis-lazuli-meaning-1
+Лунный Камень: https://compendium.luminaryoddities.org/moonstone
+Малахит: https://frequencies.lv/en/encyclopedia/malachite/
+Моокаит: https://www.unearthedcrystals.com.au/pages/mookaite-meaning
+Нефрит: https://www.theharmonystore.com/blogs/blogs/nephrite-jade-crystal-meaning-and-properties
+Обсидиан Коричневый: https://www.sacredessence.co.uk/collections/obsidian
+Обсидиан Снежный: https://www.meaningfulcharm.co.uk/pages/the-meaningful-crystal-guide
+Опал: https://irp.cdn-website.com/6b820530/files/uploaded/Healing%20Crystals-%20the%20A-Z%20guide%20to%20430%20gemstones.pdf#page=67
+Опал Желтый: https://gemslore.com/yellow-opal-meaning/
+Опал Розовый: https://www.crystaligned.com/crystals/pink-opal
+Пренит: https://www.nornenthal.org/index.php?id=105&language=en&site=edelsteinlexikon.php&sub=details
+Родонит: https://www.amethystcat.eu/blogs/crystal-blog/rhodonite-meaning
+Родохрозит: https://frequencies.lv/en/encyclopedia/rhodochrosite/
+Рубин-Фуксит: https://compendium.luminaryoddities.org/fuchsite
+Рубин-Цоизит: https://www.unearthedcrystals.com.au/pages/ruby-zoisite-meaning
+Семь чакр: https://mahadevkrupa.com/blogs/bracelets/7-chakra-bracelet-benefits
+Сердолик: https://frequencies.lv/en/encyclopedia/carnelian/
+Серпентин: https://frequencies.lv/en/encyclopedia/serpentine/
+Содалит: https://www.gemselect.com/other-info/sodalite-meaning-history-guide.php
+Тигровый Глаз: https://www.novalore.co.uk/blog/introduction-tigers-eye
+Турмалин: https://frequencies.lv/en/encyclopedia/tourmaline/
+Унакит: https://esotericwitch.com/witchcraft/crystals/unakite/
+Флюорит: https://www.gemmms.com/crystals/fluorite/
+Фосфосидерит: https://www.crystaligned.com/crystals/phosphosiderite
+Цитрин: https://www.ifshe.co.uk/blogs/articles/citrine-crystal-meaning
+Чароит: https://compendium.luminaryoddities.org/charoite
+Шунгит: https://frequencies.lv/en/encyclopedia/shungite/
+Яшма Далматиновая: https://frequencies.lv/en/encyclopedia/dalmatian-jasper/
+Яшма Красная: https://crystalgemstones.net/red-jasper-meaning-and-spiritual-properties.html
+Яшма Шмелиная: https://compendium.luminaryoddities.org/bumblebee-stone
+
+Вопросы для сверки (номера строк исходной таблицы):
+26 — в названии указан Серый Агат, в описании Чёрный Агат. В тексте использовано название; основу не указывали.
+88 — в названии размер бусин 8×13 мм, в описании 8–10 мм. Размер бусин опущен до уточнения.
+93 — исходное название не упоминает красную нить, а описание указывает её. Основу не указывали.
+106 — в названии Изумруд Светлый, в описании зелёный берилл и сравнение с изумрудом. Вид камня требует проверки.
+111–112 — в названии указаны Семь чакр и Шунгит, состав остальных камней и единицы размера 18–24 не указаны. Для Шунгита приведена подтверждённая символика, остальные камни требуют уточнения.
+109–110 — шмелиная яшма: состав материала необходимо подтвердить у поставщика; некоторые разновидности могут содержать соединения мышьяка. Источник: https://soulbase.io/library/crystals/bumblebee-jasper
+
+Строки без описания:
